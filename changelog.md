@@ -12,6 +12,15 @@ Two lines of work run through this repository:
 
 ---
 
+## 2026-11-28
+
+### Redesign
+
+#### Added
+- A README for the repository: what the site is, how this fork relates to upstream, the technology used, the page routes, how to set it up and configure it, the three content backends, the folder layout, deployment and the rules for contributing. (`f7125a7`)
+
+---
+
 ## 2026-11-12
 
 ### Redesign
