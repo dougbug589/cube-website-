@@ -19,6 +19,9 @@ Two lines of work run through this repository:
 #### Added
 - A README for the repository: what the site is, how this fork relates to upstream, the technology used, the page routes, how to set it up and configure it, the three content backends, the folder layout, deployment and the rules for contributing. (`f7125a7`)
 
+#### Changed
+- The README is now compact: the CUBE logo (light and dark versions) with links and technology badges at the top, then the overview, quick start and content backends; environment variables, pages and folder layout fold open on click. (`db1ba61`)
+
 ---
 
 ## 2026-11-12
